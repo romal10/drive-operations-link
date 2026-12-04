@@ -1,5 +1,5 @@
 // Offline support: the app shell and the OCR engine are cached on first visit; everything else same-origin is cached as it is used.
-const CACHE = 'drive-ops-v38';
+const CACHE = 'drive-ops-v39';
 const PRECACHE = ['/drive-operations-link/', '/drive-operations-link/manifest.webmanifest', '/drive-operations-link/icon-192.png', '/drive-operations-link/icon-512.png', '/drive-operations-link/apple-touch-icon.png',
   '/drive-operations-link/ocr/worker.min.js', '/drive-operations-link/ocr/tesseract-core-lstm.wasm.js', '/drive-operations-link/ocr/tesseract-core-simd-lstm.wasm.js', '/drive-operations-link/ocr/tesseract-core-relaxedsimd-lstm.wasm.js', '/drive-operations-link/ocr/deu.traineddata.gz'];
 
